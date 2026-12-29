@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/3.pdf">Bölüm 3 (PDF)</a>
+  <h1>Kesikli değişken ve binom dağılımı</h1>
+  <p class="lead">Dört bağımsız paketin her biri 0,1 olasılıkla kayboluyor. Tam bir kayıp ile en az bir kayıp aynı olay mı?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="sayim-intuition" data-min="3">
+  <h2>Sayıya dönüştür</h2>
+  <div class="box box--intuition"><p>Kesikli rastgele değişken (discrete random variable) $X$ kayıp sayısı olsun. Olası değerleri 0, 1, 2, 3 ve 4.</p></div>
+</section>
+<section class="lsec" id="sayim-rule" data-min="3">
+  <h2>Konumları say</h2>
+  <div class="box box--rule"><p>Binom dağılımında (binomial distribution) sabit sayıda bağımsız deneme ve sabit başarı olasılığı vardır. $P(X=k)=\binom nk p^k(1-p)^{n-k}$.</p></div>
+  <div class="quiz" id="cse122-sayim-1">
+    <p class="quiz__q">Dört bağımsız paketin her biri 0,9 olasılıkla ulaşırsa hepsinin ulaşma olasılığı nedir?</p>
+    <button class="quiz__opt">0,9<span class="why">0,9 yalnızca bir paketi kapsar.</span></button>
+    <button class="quiz__opt" data-correct>0,6561<span class="why">Dört olasılığı çarp.</span></button>
+  </div>
+</section>
+<section class="lsec" id="sayim-example" data-min="3">
+  <h2>Tek kaybı hesapla</h2>
+  <div class="box box--example"><p>İlk paket kaybolup diğerleri gelirse olasılık $0{,}1\cdot0{,}9^3$. Kayıp dört konumdan birinde olabilir. Toplam $0{,}2916$.</p></div>
+</section>
+<section class="lsec" id="sayim-trap" data-min="3">
+  <h2>Tümleyeni seç</h2>
+  <div class="box box--trap"><p>En az bir kayıp için sıfır kaybı çıkar. $1-0{,}9^4=0{,}3439$ birden fazla kaybı da içerir.</p></div>
+  <div class="quiz" id="cse122-sayim-3">
+    <p class="quiz__q">Binom modelinde n=4, p=0,1 için beklenen sayı nedir?</p>
+    <button class="quiz__opt" data-correct>0,4<span class="why">Beklenen değer np olur.</span></button>
+    <button class="quiz__opt">1<span class="why">Beklenti tam sayı olmak zorunda değildir.</span></button>
+  </div>
+</section>
+</article>

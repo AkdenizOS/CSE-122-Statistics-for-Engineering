@@ -1,0 +1,969 @@
+{
+  "version": 2,
+  "papers": [
+    {
+      "id": "derleme",
+      "title": "Sınav derlemesi",
+      "file": "exams/archive/derleme.pdf",
+      "exam": "other"
+    },
+    {
+      "id": "eci-114",
+      "title": "ECI 114 · Fall 2011 · Çözümlü örnek (CSE 122 dışı)",
+      "file": "exams/archive/eci-114.pdf",
+      "exam": "practice"
+    },
+    {
+      "id": "final-1830",
+      "title": "final · 1830",
+      "file": "exams/archive/final-1830.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-1831",
+      "title": "final · 1831",
+      "file": "exams/archive/final-1831.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-1832",
+      "title": "final · 1832",
+      "file": "exams/archive/final-1832.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-1833",
+      "title": "final · 1833",
+      "file": "exams/archive/final-1833.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-1834",
+      "title": "final · 1834",
+      "file": "exams/archive/final-1834.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-1835",
+      "title": "final · 1835",
+      "file": "exams/archive/final-1835.png",
+      "exam": "final"
+    },
+    {
+      "id": "midterm-1824",
+      "title": "Vize · 1824",
+      "file": "exams/archive/midterm-1824.png",
+      "exam": "vize"
+    },
+    {
+      "id": "midterm-1825",
+      "title": "Vize · 1825",
+      "file": "exams/archive/midterm-1825.png",
+      "exam": "vize"
+    },
+    {
+      "id": "midterm-1826",
+      "title": "Vize · 1826",
+      "file": "exams/archive/midterm-1826.png",
+      "exam": "vize"
+    },
+    {
+      "id": "midterm-1827",
+      "title": "Vize · 1827",
+      "file": "exams/archive/midterm-1827.png",
+      "exam": "vize"
+    },
+    {
+      "id": "midterm-1828",
+      "title": "Vize · 1828",
+      "file": "exams/archive/midterm-1828.png",
+      "exam": "vize"
+    },
+    {
+      "id": "photo-0029",
+      "title": "Sınav fotoğrafı · 0029",
+      "file": "exams/archive/photo-0029.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0030",
+      "title": "Sınav fotoğrafı · 0030",
+      "file": "exams/archive/photo-0030.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0031",
+      "title": "Sınav fotoğrafı · 0031",
+      "file": "exams/archive/photo-0031.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0032",
+      "title": "Sınav fotoğrafı · 0032",
+      "file": "exams/archive/photo-0032.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0033",
+      "title": "Sınav fotoğrafı · 0033",
+      "file": "exams/archive/photo-0033.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0034",
+      "title": "Sınav fotoğrafı · 0034",
+      "file": "exams/archive/photo-0034.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0035",
+      "title": "Sınav fotoğrafı · 0035",
+      "file": "exams/archive/photo-0035.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0036",
+      "title": "Sınav fotoğrafı · 0036",
+      "file": "exams/archive/photo-0036.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0037",
+      "title": "Sınav fotoğrafı · 0037",
+      "file": "exams/archive/photo-0037.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0038",
+      "title": "Sınav fotoğrafı · 0038",
+      "file": "exams/archive/photo-0038.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0039",
+      "title": "Sınav fotoğrafı · 0039",
+      "file": "exams/archive/photo-0039.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0040",
+      "title": "Sınav fotoğrafı · 0040",
+      "file": "exams/archive/photo-0040.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0041",
+      "title": "Sınav fotoğrafı · 0041",
+      "file": "exams/archive/photo-0041.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0042",
+      "title": "Sınav fotoğrafı · 0042",
+      "file": "exams/archive/photo-0042.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0043",
+      "title": "Sınav fotoğrafı · 0043",
+      "file": "exams/archive/photo-0043.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0044",
+      "title": "Sınav fotoğrafı · 0044",
+      "file": "exams/archive/photo-0044.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0045",
+      "title": "Sınav fotoğrafı · 0045",
+      "file": "exams/archive/photo-0045.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0046",
+      "title": "Sınav fotoğrafı · 0046",
+      "file": "exams/archive/photo-0046.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0047",
+      "title": "Sınav fotoğrafı · 0047",
+      "file": "exams/archive/photo-0047.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0048",
+      "title": "Sınav fotoğrafı · 0048",
+      "file": "exams/archive/photo-0048.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0049",
+      "title": "Sınav fotoğrafı · 0049",
+      "file": "exams/archive/photo-0049.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0050",
+      "title": "Sınav fotoğrafı · 0050",
+      "file": "exams/archive/photo-0050.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0051",
+      "title": "Sınav fotoğrafı · 0051",
+      "file": "exams/archive/photo-0051.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0052",
+      "title": "Sınav fotoğrafı · 0052",
+      "file": "exams/archive/photo-0052.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0053",
+      "title": "Sınav fotoğrafı · 0053",
+      "file": "exams/archive/photo-0053.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0054",
+      "title": "Sınav fotoğrafı · 0054",
+      "file": "exams/archive/photo-0054.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0055",
+      "title": "Sınav fotoğrafı · 0055",
+      "file": "exams/archive/photo-0055.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0056",
+      "title": "Sınav fotoğrafı · 0056",
+      "file": "exams/archive/photo-0056.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0057",
+      "title": "Sınav fotoğrafı · 0057",
+      "file": "exams/archive/photo-0057.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0058",
+      "title": "Sınav fotoğrafı · 0058",
+      "file": "exams/archive/photo-0058.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0059",
+      "title": "Sınav fotoğrafı · 0059",
+      "file": "exams/archive/photo-0059.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0060",
+      "title": "Sınav fotoğrafı · 0060",
+      "file": "exams/archive/photo-0060.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0061",
+      "title": "Sınav fotoğrafı · 0061",
+      "file": "exams/archive/photo-0061.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0062",
+      "title": "Sınav fotoğrafı · 0062",
+      "file": "exams/archive/photo-0062.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0063",
+      "title": "Sınav fotoğrafı · 0063",
+      "file": "exams/archive/photo-0063.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0064",
+      "title": "Sınav fotoğrafı · 0064",
+      "file": "exams/archive/photo-0064.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0065",
+      "title": "Sınav fotoğrafı · 0065",
+      "file": "exams/archive/photo-0065.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0066",
+      "title": "Sınav fotoğrafı · 0066",
+      "file": "exams/archive/photo-0066.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0070",
+      "title": "Sınav fotoğrafı · 0070",
+      "file": "exams/archive/photo-0070.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "photo-0071",
+      "title": "Sınav fotoğrafı · 0071",
+      "file": "exams/archive/photo-0071.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "quiz1-1816",
+      "title": "quiz1 · 1816",
+      "file": "exams/archive/quiz1-1816.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "quiz1-1817",
+      "title": "quiz1 · 1817",
+      "file": "exams/archive/quiz1-1817.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "quiz1-1818",
+      "title": "quiz1 · 1818",
+      "file": "exams/archive/quiz1-1818.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "quiz1-1819",
+      "title": "quiz1 · 1819",
+      "file": "exams/archive/quiz1-1819.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "quiz1-1820",
+      "title": "quiz1 · 1820",
+      "file": "exams/archive/quiz1-1820.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "quiz1-1821",
+      "title": "quiz1 · 1821",
+      "file": "exams/archive/quiz1-1821.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "quiz3-1822",
+      "title": "quiz3 · 1822",
+      "file": "exams/archive/quiz3-1822.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-derleme",
+      "title": "TTT · Sınav derlemesi",
+      "file": "exams/archive/ttt-derleme.pdf",
+      "exam": "other"
+    },
+    {
+      "id": "ttt-final-1830",
+      "title": "ttt · final · 1830",
+      "file": "exams/archive/ttt-final-1830.png",
+      "exam": "final"
+    },
+    {
+      "id": "ttt-final-1831",
+      "title": "ttt · final · 1831",
+      "file": "exams/archive/ttt-final-1831.png",
+      "exam": "final"
+    },
+    {
+      "id": "ttt-final-1832",
+      "title": "ttt · final · 1832",
+      "file": "exams/archive/ttt-final-1832.png",
+      "exam": "final"
+    },
+    {
+      "id": "ttt-final-1833",
+      "title": "ttt · final · 1833",
+      "file": "exams/archive/ttt-final-1833.png",
+      "exam": "final"
+    },
+    {
+      "id": "ttt-final-1834",
+      "title": "ttt · final · 1834",
+      "file": "exams/archive/ttt-final-1834.png",
+      "exam": "final"
+    },
+    {
+      "id": "ttt-final-1835",
+      "title": "ttt · final · 1835",
+      "file": "exams/archive/ttt-final-1835.png",
+      "exam": "final"
+    },
+    {
+      "id": "ttt-midterm-1824",
+      "title": "ttt · Vize · 1824",
+      "file": "exams/archive/ttt-midterm-1824.png",
+      "exam": "vize"
+    },
+    {
+      "id": "ttt-midterm-1825",
+      "title": "ttt · Vize · 1825",
+      "file": "exams/archive/ttt-midterm-1825.png",
+      "exam": "vize"
+    },
+    {
+      "id": "ttt-midterm-1826",
+      "title": "ttt · Vize · 1826",
+      "file": "exams/archive/ttt-midterm-1826.png",
+      "exam": "vize"
+    },
+    {
+      "id": "ttt-midterm-1827",
+      "title": "ttt · Vize · 1827",
+      "file": "exams/archive/ttt-midterm-1827.png",
+      "exam": "vize"
+    },
+    {
+      "id": "ttt-midterm-1828",
+      "title": "ttt · Vize · 1828",
+      "file": "exams/archive/ttt-midterm-1828.png",
+      "exam": "vize"
+    },
+    {
+      "id": "ttt-quiz1-1816",
+      "title": "ttt · quiz1 · 1816",
+      "file": "exams/archive/ttt-quiz1-1816.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-quiz1-1817",
+      "title": "ttt · quiz1 · 1817",
+      "file": "exams/archive/ttt-quiz1-1817.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-quiz1-1818",
+      "title": "ttt · quiz1 · 1818",
+      "file": "exams/archive/ttt-quiz1-1818.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-quiz1-1819",
+      "title": "ttt · quiz1 · 1819",
+      "file": "exams/archive/ttt-quiz1-1819.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-quiz1-1820",
+      "title": "ttt · quiz1 · 1820",
+      "file": "exams/archive/ttt-quiz1-1820.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-quiz1-1821",
+      "title": "ttt · quiz1 · 1821",
+      "file": "exams/archive/ttt-quiz1-1821.png",
+      "exam": "quiz"
+    },
+    {
+      "id": "ttt-quiz3-1822",
+      "title": "ttt · quiz3 · 1822",
+      "file": "exams/archive/ttt-quiz3-1822.png",
+      "exam": "quiz"
+    }
+  ],
+  "questions": [
+    {
+      "id": "quiz-3",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "veri"
+      ],
+      "exam": "quiz",
+      "number": "3",
+      "label": "Quiz · 3",
+      "paper": "exams/archive/derleme.pdf#page=1",
+      "ref": "Derleme · s. 1 · quiz · 3",
+      "stem": "A statistic is:",
+      "solution": "A sample characteristic. Örneklem ortalaması buna örnektir.",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-6",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "aralik"
+      ],
+      "exam": "quiz",
+      "number": "6",
+      "label": "Quiz · 6",
+      "paper": "exams/archive/derleme.pdf#page=1",
+      "ref": "Derleme · s. 1 · quiz · 6",
+      "stem": "A parameter is:",
+      "solution": "A population characteristic. Evren ortalaması buna örnektir.",
+      "lang": "en"
+    },
+    {
+      "id": "vize-1",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "veri"
+      ],
+      "exam": "vize",
+      "number": "1",
+      "label": "Vize · 1",
+      "paper": "exams/archive/derleme.pdf#page=3",
+      "ref": "Derleme · s. 3 · vize · 1",
+      "stem": "List different types of graphs that can be used for numeric data.",
+      "solution": "Histogram, box plot, stem-and-leaf plot, dot plot.",
+      "lang": "en"
+    },
+    {
+      "id": "vize-2",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "olasilik"
+      ],
+      "exam": "vize",
+      "number": "2",
+      "label": "Vize · 2",
+      "paper": "exams/archive/derleme.pdf#page=3",
+      "ref": "Derleme · s. 3 · vize · 2",
+      "stem": "Suppose 5 in 100 people has a certain disease. A test detects the disease in 90 % of diseased people. The test also \"detects\" the disease in 2 % of healthy people. With what probability does a positive test diagnose the disease? Explain your result.",
+      "solution": "10.000 kişide 450 gerçek ve 190 yanlış pozitif beklenir. Pozitifler içinde hasta oranı 450/640 ≈ %70,31.",
+      "lang": "en"
+    },
+    {
+      "id": "vize-9",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "normal"
+      ],
+      "exam": "vize",
+      "number": "9",
+      "label": "Vize · 9",
+      "paper": "exams/archive/derleme.pdf#page=3",
+      "ref": "Derleme · s. 3 · vize · 9",
+      "stem": "What percentage of the data lies within 2 standard deviations of the mean for the normal distribution?",
+      "solution": "Standart normal eğrinin −2 ile 2 arasındaki alanı yaklaşık %95,45.",
+      "lang": "en"
+    },
+    {
+      "id": "vize-10",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "olasilik"
+      ],
+      "exam": "vize",
+      "number": "10",
+      "label": "Vize · 10",
+      "paper": "exams/archive/derleme.pdf#page=3",
+      "ref": "Derleme · s. 3 · vize · 10",
+      "stem": "When we toss a die twice and record the results in the sequence that they occur. What is the sample space?",
+      "solution": "1 ile 6 arasında iki tam sayıdan oluşan 36 sıralı çift. (1,2) ile (2,1) farklı sonuçlardır.",
+      "lang": "en"
+    },
+    {
+      "id": "final-7",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "normal"
+      ],
+      "exam": "final",
+      "number": "7",
+      "label": "Final · 7",
+      "paper": "exams/archive/derleme.pdf#page=4",
+      "ref": "Derleme · s. 4 · final · 7",
+      "stem": "Calculate the probability that X Normal distributed random variable with mean 7 and standard deviation 4 taking a value between 5 and 9.",
+      "solution": "Sınırlar −0,5 ve 0,5 olur. Simetriden 2 × 0,19146 = 0,38292.",
+      "lang": "en"
+    },
+    {
+      "id": "final-4",
+      "group": "derleme",
+      "type": "open",
+      "topics": [
+        "test"
+      ],
+      "exam": "final",
+      "number": "4",
+      "label": "Final · 4",
+      "paper": "exams/archive/derleme.pdf#page=4",
+      "ref": "Derleme · s. 4 · final · 4",
+      "stem": "(Z-test about a population mean). The number of concurrent users for some internet service provider has always averaged 6000 with a standard deviation of 600. After equipment upgrade, the average number of users at 121 randomly selected moments is 6220. Does it indicate, at a 10% level of significance, that the mean number of concurrent users has increased? Assume that the standard deviation of the number of concurrent users has not changed.",
+      "solution": "Sağ kuyruk testi için z = 220/(600/11) ≈ 4,03. Kritik değer 1,282 aşıldığından artış yönünde kanıt var.",
+      "lang": "en"
+    },
+    {
+      "id": "pratik-9",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "veri"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "1, 4, 6, 9 serisinin medyanı kaçtır?",
+      "options": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "why": "Ortadaki iki değerin ortalaması (4+6)/2 olur.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-10",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "veri"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Tüm sıcaklıklara 8 derece eklenirse standart sapma nasıl değişir?",
+      "options": [
+        "Değişmez",
+        "8 artar",
+        "64 artar"
+      ],
+      "answer": 0,
+      "why": "Ortalama da 8 artar ve her sapma aynı kalır.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-11",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "olasilik"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "20 mavi kartın 4’ü kusurlu. Mavi olduğu bilinen rastgele bir kartın kusur olasılığı nedir?",
+      "options": [
+        "0,04",
+        "0,2",
+        "0,8"
+      ],
+      "answer": 1,
+      "why": "Koşul kümeyi 20 karta indirir.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-12",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "olasilik"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Birbirini dışlayan iki olayın olasılıkları 0,2 ve 0,5. Birleşim kaçtır?",
+      "options": [
+        "0,1",
+        "0,6",
+        "0,7"
+      ],
+      "answer": 2,
+      "why": "Kesişim boş olduğu için iki olasılık toplanır.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-13",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "sayim"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Üç adil bağımsız para atışında tam iki yazı olasılığı nedir?",
+      "options": [
+        "3/8",
+        "1/8",
+        "1/2"
+      ],
+      "answer": 0,
+      "why": "Sekiz eş olasılıklı dizinin üçünde iki yazı var.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-14",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "sayim"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Binom modelinde n=10 ve p=0,2 için varyans nedir?",
+      "options": [
+        "2",
+        "1,6",
+        "0,4"
+      ],
+      "answer": 1,
+      "why": "np(1−p) = 10 × 0,2 × 0,8.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-15",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "normal"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Standart normal dağılımda sıfırın solunda ne kadar alan vardır?",
+      "options": [
+        "0",
+        "1",
+        "0,5"
+      ],
+      "answer": 2,
+      "why": "Simetri toplam alanı iki eşit parçaya böler.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-16",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "normal"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Ortak tabloda X=1 satırının iki hücresi 0,12 ve 0,28. P(X=1) nedir?",
+      "options": [
+        "0,40",
+        "0,16",
+        "0,0336"
+      ],
+      "answer": 0,
+      "why": "Diğer değişkenin tüm ayrık durumları üzerinden topla.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-17",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "aralik"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Bağımsız 64 ölçümde evren sapması 16 ise ortalamanın standart hatası kaçtır?",
+      "options": [
+        "4",
+        "2",
+        "0,25"
+      ],
+      "answer": 1,
+      "why": "16 sayısını 64’ün kareköküne böl.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-18",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "aralik"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Normal evrende sapma bilinmiyor. 12 bağımsız ölçümle ortalama için t aralığının serbestlik derecesi kaçtır?",
+      "options": [
+        "12",
+        "10",
+        "11"
+      ],
+      "answer": 2,
+      "why": "Örneklem sapması kullanıldığında n−1 alınır.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-19",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "test"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Gerçekte doğru olan sıfır hipotezini reddetmek hangi hatadır?",
+      "options": [
+        "Tip I",
+        "Tip II",
+        "Örnekleme hatası tanımsızdır"
+      ],
+      "answer": 0,
+      "why": "Tip I hata yanlış alarmdır.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-20",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "test"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "p=0,08 ve anlamlılık düzeyi 0,01 ise hangi yorum uygundur?",
+      "options": [
+        "H₀ kesin doğrudur",
+        "Ret için kanıt yetersiz",
+        "H₀ reddedilir"
+      ],
+      "answer": 1,
+      "why": "p eşikten büyük olduğu için ret koşulu sağlanmaz.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-21",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "regresyon"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Tahmin doğrusu y=4+2x ise x üç birim arttığında tahmin ne kadar artar?",
+      "options": [
+        "10",
+        "2",
+        "6"
+      ],
+      "answer": 2,
+      "why": "Eğim ile x değişimini çarp. Sabit terim farkta yok olur.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    },
+    {
+      "id": "pratik-22",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "regresyon"
+      ],
+      "ref": "Alıştırma · CSE 122 slaytları",
+      "stem": "Hangi Pearson korelasyonu daha güçlü doğrusal ilişki gösterir?",
+      "options": [
+        "−0,9",
+        "0,6",
+        "0,1"
+      ],
+      "answer": 0,
+      "why": "Güç için mutlak değeri karşılaştır. İşaret yönü belirtir.",
+      "sources": [
+        "slides"
+      ],
+      "lang": "tr"
+    }
+  ],
+  "topics": [
+    {
+      "id": "veri",
+      "title": "Merkez ve yayılım",
+      "lesson": "veri"
+    },
+    {
+      "id": "olasilik",
+      "title": "Koşullu olasılık ve Bayes",
+      "lesson": "olasilik"
+    },
+    {
+      "id": "sayim",
+      "title": "Kesikli değişken ve binom dağılımı",
+      "lesson": "sayim"
+    },
+    {
+      "id": "normal",
+      "title": "Normal dağılım ve ortak olasılık",
+      "lesson": "normal"
+    },
+    {
+      "id": "aralik",
+      "title": "Örneklem ortalaması ve güven aralığı",
+      "lesson": "aralik"
+    },
+    {
+      "id": "test",
+      "title": "Hipotez testi ve iki örneklem",
+      "lesson": "test"
+    },
+    {
+      "id": "regresyon",
+      "title": "Doğrusal regresyon ve korelasyon",
+      "lesson": "regresyon"
+    }
+  ],
+  "sources": {
+    "slides": "CSE 122 slaytları"
+  },
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice"
+    },
+    {
+      "id": "derleme",
+      "title": "Sınav derlemesinden seçmeler",
+      "note": "Yıl belirtilmemiştir. Bazı sorular açık uçlu biçimde sunulur."
+    }
+  ]
+}

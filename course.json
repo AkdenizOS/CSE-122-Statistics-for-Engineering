@@ -1,0 +1,129 @@
+{
+  "version": 2,
+  "code": "CSE 122",
+  "slug": "cse-122",
+  "repo": "CSE-122-Statistics-for-Engineering",
+  "title": "Statistics for Engineering",
+  "program": "cse",
+  "year": 1,
+  "lead": "Ölçümleri özetle, olasılık modeli kur ve örneklemden hareketle mühendislik kararlarını sınamayı öğren.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=veri"
+  },
+  "questions": "exams/questions.json",
+  "parts": [
+    {
+      "title": "Veri ve olasılık",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "veri",
+          "title": "Merkez ve yayılım",
+          "file": "lessons/veri.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "olasilik",
+          "title": "Koşullu olasılık ve Bayes",
+          "file": "lessons/olasilik.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "sayim",
+          "title": "Kesikli değişken ve binom dağılımı",
+          "file": "lessons/sayim.html",
+          "min": 12
+        }
+      ]
+    },
+    {
+      "title": "Dağılımlar ve çıkarım",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "normal",
+          "title": "Normal dağılım ve ortak olasılık",
+          "file": "lessons/normal.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "aralik",
+          "title": "Örneklem ortalaması ve güven aralığı",
+          "file": "lessons/aralik.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "test",
+          "title": "Hipotez testi ve iki örneklem",
+          "file": "lessons/test.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "regresyon",
+          "title": "Doğrusal regresyon ve korelasyon",
+          "file": "lessons/regresyon.html",
+          "min": 12
+        }
+      ]
+    },
+    {
+      "title": "Çalışma kaynakları",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Soru bankası"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        },
+        {
+          "kind": "note",
+          "title": "Öğrenci notları",
+          "file": "resources/notes/statistics.md"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "Ders bilgi formu",
+      "file": "resources/course.pdf"
+    },
+    {
+      "title": "İngilizce slaytlar",
+      "file": "resources/slides/statistics-en.pdf"
+    },
+    {
+      "title": "İstatistik tabloları",
+      "file": "resources/notes/tables.pdf"
+    },
+    {
+      "title": "Emirhan’ın notları",
+      "file": "resources/notes/emirhan.pdf"
+    },
+    {
+      "title": "Forsyth",
+      "file": "resources/books/forsyth.pdf"
+    },
+    {
+      "title": "Mendenhall ve Sincich",
+      "file": "resources/books/mendenhall-sincich.pdf"
+    }
+  ],
+  "assignments": [
+    {
+      "title": "MATLAB laboratuvarları",
+      "file": "assignments/labs.zip"
+    }
+  ]
+}

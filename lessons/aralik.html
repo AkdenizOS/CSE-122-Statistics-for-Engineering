@@ -1,0 +1,50 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/7.pdf">Bölüm 7 (PDF)</a> · <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/8.pdf">Bölüm 8 (PDF)</a>
+  <h1>Örneklem ortalaması ve güven aralığı</h1>
+  <p class="lead">Dolum makinesinden bağımsız 36 ölçüm aldın. Ortalama 101 ml ve bilinen evren standart sapması 6 ml. Ortalama tahmini ne kadar oynar?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="aralik-intuition" data-min="3">
+  <h2>Deneyi tekrarla</h2>
+  <div class="box box--intuition"><p>Her 36’lı gruptan bir ortalama elde et. Bu ortalamaların dağılımına örnekleme dağılımı (sampling distribution) denir. Merkezi limit teoremi, bağımsız ve aynı dağılımlı sonlu varyanslı ölçümlerde büyük örneklemler için normal yaklaşımı destekler.</p></div>
+</section>
+<section class="lsec" id="aralik-rule" data-min="3">
+  <h2>Hata ölçeğini hesapla</h2>
+  <div class="box box--rule"><p>Standart hata (standard error) $\sigma/\sqrt n=6/6=1$ ml. Örneklem büyüdükçe ortalama daha kararlı hale gelir.</p></div>
+  <div class="quiz" id="cse122-aralik-1">
+    <p class="quiz__q">Bağımsız gözlemlerde n dört katına çıkarsa standart hata ne olur?</p>
+    <button class="quiz__opt">Dörtte bire iner<span class="why">Dörtte bire inen ortalamanın varyansıdır.</span></button>
+    <button class="quiz__opt" data-correct>Yarıya iner<span class="why">Karekök iki katına çıkar.</span></button>
+  </div>
+</section>
+<section class="lsec" id="aralik-example" data-min="3">
+  <h2>Aralığı kur</h2>
+  <div class="box box--example"><p>Normal evren ve bilinen sapma için %95 güven aralığı (confidence interval) $\bar x\pm1{,}96\sigma/\sqrt n$. Alt sınır 99,04 ve üst sınır 102,96 ml.</p></div>
+  <div id="aralik-lab"></div>
+  <div data-exam-ref="quiz-6"></div>
+</section>
+<section class="lsec" id="aralik-trap" data-min="3">
+  <h2>Yüzdeyi yorumla</h2>
+  <div class="box box--trap"><p>%95, aynı yöntemle tekrarlanan örneklemelerde gerçek ortalamayı kapsayan aralıkların uzun dönem oranıdır. Tek tek şişelerin %95’ini kapsama iddiası taşımaz.</p></div>
+  <div class="quiz" id="cse122-aralik-3">
+    <p class="quiz__q">Aynı normal örneklemde bilinen sapmayla güven düzeyi %95’ten %99’a çıkarsa aralık nasıl değişir?</p>
+    <button class="quiz__opt" data-correct>Genişler<span class="why">Daha fazla alan için kritik değer artar.</span></button>
+    <button class="quiz__opt">Daralır<span class="why">Dar aralık aynı hatayla daha az alan kapsar.</span></button>
+  </div>
+</section>
+</article>
+<script>
+(() => {
+  const frames = [4,9,16,36,144].map(n=>({label:"n = "+n,value:6/Math.sqrt(n),detail:"%95 hata payı = "+(1.96*6/Math.sqrt(n)).toFixed(2)+" ml"}));
+  const max = Math.max(...frames.map(f => f.value));
+  Lab.stepper(document.getElementById("aralik-lab"), {
+    title: "Örneklem büyüdükçe",
+    frames,
+    render(f, idx, stage) {
+      stage.innerHTML = `<p>${f.label} · Standart hata (ml) = <strong>${f.value.toFixed(2)}</strong></p>
+        <div style="height:10px;background:var(--accent);width:${100*f.value/max}%"></div>
+        <p>${f.detail}</p>`;
+    }
+  });
+})();
+</script>

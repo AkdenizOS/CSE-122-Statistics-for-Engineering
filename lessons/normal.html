@@ -1,0 +1,34 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/4.pdf">Bölüm 4 (PDF)</a> · <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/5.pdf">Bölüm 5 (PDF)</a>
+  <h1>Normal dağılım ve ortak olasılık</h1>
+  <p class="lead">Bir parçanın çapı normal dağılıyor. Ortalama 50 mm, standart sapma 2 mm. 54 mm sınırı ne kadar uzakta?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="normal-intuition" data-min="3">
+  <h2>Eğrinin alanı</h2>
+  <div class="box box--intuition"><p>Sürekli değişkende olasılık yoğunluğu (probability density) eğrinin yüksekliğidir. Bir aralığın olasılığı eğrinin o aralıkta kalan alanıdır.</p></div>
+</section>
+<section class="lsec" id="normal-rule" data-min="3">
+  <h2>Ölçeği kaldır</h2>
+  <div class="box box--rule"><p>Standart puan (z-score) $z=(x-\mu)/\sigma$. Sınır için $(54-50)/2=2$. Ölçü birimi sadeleşir.</p></div>
+  <div class="quiz" id="cse122-normal-1">
+    <p class="quiz__q">Ortalama 50 ve standart sapma 2 ise 46 için z kaçtır?</p>
+    <button class="quiz__opt" data-correct>−2<span class="why">46 ortalamanın iki sapma altında.</span></button>
+    <button class="quiz__opt">2<span class="why">Pozitif işaret üst tarafı gösterir.</span></button>
+  </div>
+</section>
+<section class="lsec" id="normal-example" data-min="3">
+  <h2>Kuyruğu bul</h2>
+  <div class="box box--example"><p>Standart normal birikimli dağılımı $\Phi(2)\approx0{,}9772$ soldaki alanı verir. Üst sınırı aşan oran yaklaşık $1-0{,}9772=0{,}0228$.</p></div>
+  <div data-exam-ref="vize-9"></div>
+</section>
+<section class="lsec" id="normal-trap" data-min="3">
+  <h2>İkinci ölçüt ekle</h2>
+  <div class="box box--trap"><p>Boy ve çapın birlikte sınırı aşması ortak olasılıktır (joint probability). Marjinal olasılıkları doğrudan çarpmak için bağımsızlık gerekir.</p></div>
+  <div class="quiz" id="cse122-normal-3">
+    <p class="quiz__q">Sürekli normal değişkenin tam 54 olma olasılığı nedir?</p>
+    <button class="quiz__opt">0,5<span class="why">0,5 ortalamanın bir tarafındaki alandır.</span></button>
+    <button class="quiz__opt" data-correct>0<span class="why">Tek noktanın genişliği sıfırdır.</span></button>
+  </div>
+</section>
+</article>

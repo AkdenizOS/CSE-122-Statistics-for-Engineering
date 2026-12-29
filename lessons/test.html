@@ -1,0 +1,34 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/9.pdf">Bölüm 9 (PDF)</a> · <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/10.pdf">Bölüm 10 (PDF)</a>
+  <h1>Hipotez testi ve iki örneklem</h1>
+  <p class="lead">Aynı 12 cihazın güncelleme öncesi ve sonrası süreleri var. Güncelleme ortalama süreyi kısaltıyor mu?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="test-intuition" data-min="3">
+  <h2>Ölçümleri eşleştir</h2>
+  <div class="box box--intuition"><p>Her cihazın önceki süresinden sonraki süreyi çıkar. Eşleştirilmiş testte (paired test) pozitif fark iyileşmedir. Analiz birimi cihazdır.</p></div>
+</section>
+<section class="lsec" id="test-rule" data-min="3">
+  <h2>Yönü belirle</h2>
+  <div class="box box--rule"><p>Sıfır hipotezi (null hypothesis) $H_0:\mu_D=0$, alternatif $H_1:\mu_D&gt;0$. Bağımsız normal farklar için $t=\bar D/(s_D/\sqrt n)$.</p></div>
+  <div class="quiz" id="cse122-test-1">
+    <p class="quiz__q">Aynı 12 cihazın iki ölçümü kaç fark üretir?</p>
+    <button class="quiz__opt" data-correct>12<span class="why">Cihaz başına bir fark var.</span></button>
+    <button class="quiz__opt">24<span class="why">24 ham ölçüm sayısıdır.</span></button>
+  </div>
+</section>
+<section class="lsec" id="test-example" data-min="3">
+  <h2>Kanıtı tart</h2>
+  <div class="box box--example"><p>Ortalama fark 3 ms ve farkların sapması 6 ms ise $t=3/(6/\sqrt{12})\approx1{,}73$. Sağ kuyrukta 11 serbestlik derecesiyle %5 kritik değer yaklaşık 1,796. Sıfır hipotezini reddetmek için kanıt yetersiz.</p></div>
+  <div data-exam-ref="final-4"></div>
+</section>
+<section class="lsec" id="test-trap" data-min="3">
+  <h2>Kararı sınırla</h2>
+  <div class="box box--trap"><p>p değeri (p-value), sıfır hipotezi altında en az gözlenen kadar uç sonuç olasılığıdır. Farklı cihaz gruplarında doğal eşleşme yoksa bağımsız iki örneklem yöntemini değerlendir.</p></div>
+  <div class="quiz" id="cse122-test-3">
+    <p class="quiz__q">p=0,03 ve anlamlılık düzeyi 0,05 ise karar nedir?</p>
+    <button class="quiz__opt">H₀ reddedilemez<span class="why">0,03 eşik olan 0,05’in altında.</span></button>
+    <button class="quiz__opt" data-correct>H₀ reddedilir<span class="why">p eşikten küçük.</span></button>
+  </div>
+</section>
+</article>

@@ -1,0 +1,50 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/1.pdf">Bölüm 1 (PDF)</a> · <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/6.pdf">Bölüm 6 (PDF)</a>
+  <h1>Merkez ve yayılım</h1>
+  <p class="lead">Bir sunucunun üç yanıt süresi 2, 3 ve 10 ms. Tipik beklemeyi hangi sayı daha iyi anlatır?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="veri-intuition" data-min="3">
+  <h2>Sıralı verinin ortası</h2>
+  <div class="box box--intuition"><p>Medyan (median) 3 ms. Son ölçüm 100 ms olsa bile ortadaki gözlem aynı kalır. Histogramda (histogram) bu uzun bekleme sağ kuyruğu uzatır.</p></div>
+</section>
+<section class="lsec" id="veri-rule" data-min="3">
+  <h2>Her ölçümün payı</h2>
+  <div class="box box--rule"><p>Aritmetik ortalama (mean) $\bar x=\sum x_i/n$. Burada $15/3=5$ ms. Sapmalar $-3,-2,5$ olduğundan toplamları sıfırdır.</p></div>
+  <div class="quiz" id="cse122-veri-1">
+    <p class="quiz__q">2, 3, 100 serisinin medyanı kaçtır?</p>
+    <button class="quiz__opt">35<span class="why">35 aritmetik ortalamadır.</span></button>
+    <button class="quiz__opt" data-correct>3<span class="why">Sıralamada ikinci gözlem 3.</span></button>
+  </div>
+</section>
+<section class="lsec" id="veri-example" data-min="3">
+  <h2>Yayılımı ölç</h2>
+  <div class="box box--example"><p>Örneklem varyansı (sample variance) için sapmaların karelerini topla ve $n-1$ ile böl. $s^2=(9+4+25)/2=19$ ms². Standart sapma $s=\sqrt{19}$ ms.</p></div>
+  <div id="veri-lab"></div>
+  <div data-exam-ref="quiz-3"></div>
+</section>
+<section class="lsec" id="veri-trap" data-min="3">
+  <h2>Birim kontrolü</h2>
+  <div class="box box--trap"><p>Varyansı milisaniye cinsinden yorumlamak birim hatasıdır. Sürelerle karşılaştırmak için karekök al.</p></div>
+  <div class="quiz" id="cse122-veri-3">
+    <p class="quiz__q">Örneklemde 5 süre varsa yansız varyansın böleni kaçtır?</p>
+    <button class="quiz__opt" data-correct>4<span class="why">Ortalama tahmini bir serbestlik derecesi tüketir.</span></button>
+    <button class="quiz__opt">5<span class="why">5 tüm evrenin varyansını hesaplarken uygun olabilir.</span></button>
+  </div>
+</section>
+</article>
+<script>
+(() => {
+  const frames = [4,10,25,100].map(x=>({label:"2, 3, "+x,value:(5+x)/3,detail:"Medyan = 3 ms"}));
+  const max = Math.max(...frames.map(f => f.value));
+  Lab.stepper(document.getElementById("veri-lab"), {
+    title: "Uç değer ortalamayı nasıl etkiler?",
+    frames,
+    render(f, idx, stage) {
+      stage.innerHTML = `<p>${f.label} · Ortalama (ms) = <strong>${f.value.toFixed(2)}</strong></p>
+        <div style="height:10px;background:var(--accent);width:${100*f.value/max}%"></div>
+        <p>${f.detail}</p>`;
+    }
+  });
+})();
+</script>

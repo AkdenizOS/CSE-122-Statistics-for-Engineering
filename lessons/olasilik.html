@@ -1,0 +1,34 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-122-Statistics-for-Engineering/blob/main/resources/slides/2.pdf">Bölüm 2 (PDF)</a>
+  <h1>Koşullu olasılık ve Bayes</h1>
+  <p class="lead">100 karttan 10’u arızalı. Test 8 arızalı ve 9 sağlam karta alarm veriyor. Alarm alan karta ne kadar güvenirsin?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="olasilik-intuition" data-min="3">
+  <h2>Referans kümesini seç</h2>
+  <div class="box box--intuition"><p>Koşullu olasılıkta (conditional probability) verilen bilgi paydayı belirler. Alarmı biliyorsan yalnızca 17 alarmı say.</p></div>
+</section>
+<section class="lsec" id="olasilik-rule" data-min="3">
+  <h2>Kesişimi böl</h2>
+  <div class="box box--rule"><p>Arıza $A$, alarm $B$ olsun. $P(A\mid B)=P(A\cap B)/P(B)$ için $P(B)&gt;0$ gerekir.</p></div>
+  <div class="quiz" id="cse122-olasilik-1">
+    <p class="quiz__q">8 gerçek ve 9 yanlış alarm varsa alarmın gerçek olma olasılığı nedir?</p>
+    <button class="quiz__opt" data-correct>8/17<span class="why">17 alarmın 8’i gerçek.</span></button>
+    <button class="quiz__opt">8/9<span class="why">9 yalnızca yanlış alarmları sayar.</span></button>
+  </div>
+</section>
+<section class="lsec" id="olasilik-example" data-min="3">
+  <h2>Ağacı ters yönde oku</h2>
+  <div class="box box--example"><p>Bayes kuralıyla $P(A\mid B)=P(B\mid A)P(A)/P(B)$. Pay $0{,}8\cdot0{,}1=0{,}08$, sonuç $8/17$.</p></div>
+  <div data-exam-ref="vize-2"></div>
+</section>
+<section class="lsec" id="olasilik-trap" data-min="3">
+  <h2>İki yönü ayır</h2>
+  <div class="box box--trap"><p>Duyarlılık (sensitivity) $8/10$. Sağlam kartların sayısı arttığında aynı duyarlılık daha fazla yanlış alarmla birlikte görülebilir.</p></div>
+  <div class="quiz" id="cse122-olasilik-3">
+    <p class="quiz__q">Bağımsız A ve B için P(A)=0,3 ve P(B)=0,2 ise kesişim nedir?</p>
+    <button class="quiz__opt">0,5<span class="why">Toplam kesişimi hesaba katmaz.</span></button>
+    <button class="quiz__opt" data-correct>0,06<span class="why">Bağımsızlık çarpıma izin verir.</span></button>
+  </div>
+</section>
+</article>
